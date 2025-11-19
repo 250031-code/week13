@@ -60,7 +60,6 @@ int main() {
     // fptr(); fptr = bye;
     // fptr();
 
-
     //                              problem16
     // int a = 5;
     // int b = 3;
